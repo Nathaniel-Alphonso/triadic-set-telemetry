@@ -1,0 +1,64 @@
+# THE BATTERY ACROSS LEGS -- PRE-REGISTRATION (written before the battery instrument runs; the across-leg readout of the joined composites + the four additive B-stratum columns, at the stamps; the instrument builds ONLY under this pinned sheet, the pre-register-before-compute law)
+
+Status: STAMPED Oct 31 2026 (the recorded pinning act; the drafted bytes frozen at the stamp).
+
+
+THE CHARGE (verbatim): "okay lets get the battery pre-reg" -- the stamp opening the battery act, the recorded acts of the development record sequence's next step (the full-trace extraction recorded at the recorded act of the development record; the join + first bar read recorded at the recorded act of the development record; THE BATTERY now; the math-leg A2 W_U read behind it). THE ACT THIS SHEET PINS: the across-leg readout of the joined composites -- every pairing, every form, pooled / B-vs-A / C-vs-A side by side (the recorded acts of the development record per-stratum directive), full receipts, every recorded the recorded acts of the development record receipt reproduced EXACT as the regression anchor before any new column -- PLUS the four additive columns pulled from the math-model audit (the recorded act of the development record): D1 the dual precision join, D2 the intra-half channel weighting + the sign-concordance table, D3 the within-slice standardization, D4 the SideC sign pin promotion + the windowed pooling. ALL calibration strictly even, zero odd degrees of freedom; ALL named grid cells computed at the stamp; ZERO verdicts inside the tool -- the bar read printed per form per column per split, PRESENTED, the interpretation never inside the instrument, the host's stamps decide. NOTHING here moves theta; NOTHING here adjudicates; NOTHING wires or actuates.
+
+## THE STANDING LAWS CARRIED (never amended inside this sheet)
+
+(1) The recorded acts of the development record law: the bar interpretation lives on the JOINED COMPOSITE ONLY -- every half read printed with the never-a-bar-read flag. (2) The recorded acts of the development record directive: B-vs-A and C-vs-A read separately beside the pooled readout on every strata-carrying leg. (3) The recorded acts of the development record framing: the labeler instrumental, the detectors mechanical -- the columns measure shapes, never re-detect labels. (4) The recorded acts of the development record law: the 4 prose stratum-D docs held out of every read. (5) The p2 laws: the 418 zero-quantity docs a different failure class, never silently pooled; the p2 legs carry NO degeneration strata (the empty-label law). (6) The 1:1-in-docs-never-channels law on every anchor gate. (7) The memory law: each leg builds its pools then frees them before the next leg; the code leg streams its row statistics without holding the 113,238-row table. (8) Pure stdlib python3, pip forbidden, offline from the caches of record only, zero GPU, zero decodes. (9) The small-even-baseline honesty: the 23/49/122 even NEG baselines named at every read they touch.
+
+## THE INPUTS (the caches of record, unchanged from the recorded acts of the development record act)
+
+The three wu-read exports + the p2 pin + the three thins; the strata join at the recorded acts of the development record basis of record (prose A 210 / B 363 / C 43 / D 4; code A 102 / B 237 / C 61 / D 0); the recorded the recorded acts of the development record console as the regression-anchor source; the recorded acts of the development record slice census for D3. Every cache pin fail-loud at load (the pin-tail law).
+
+## THE PAIRINGS (the recorded acts of the development record leg set verbatim, populations named, zero cross-cohort mixing; the control/comparison pairings carried as anchors)
+
+PROSE (doc_id parity; the 4 D docs held out): P-616-WALK (186 vs 124; B 165 / C 21 vs A 124); P-ARM (70 vs 28; B 55 / C 15 vs A 28); P-ARM-CORE (70 vs 28); P-ARM-SPARSE the control (70 vs 28).
+CODE (export half field; strata A 102 / B 237 / C 61 / D 0): C-400 (147 vs 53; B 126 / C 21 vs A 53, the n-21 guard); C-400-CORE (147 vs 53); C-400-7CH the comparison (147 vs 53).
+P2 (doc_id parity; no strata): P2-A (38 vs 125); P2-A-CORE (38 vs 125); P2-A-FT the comparison (38 vs 125); P2-B the traced population (38 vs 247 read per the recorded acts of the development record law); P2-B-FT the comparison (38 vs 337); the P2-A full comparison line (85 vs 247, in-sample on the even half for the weights, named).
+
+## THE MACHINERY GATES (fail-loud BEFORE any new column; every recorded receipt reproduced at 5e-5, any mismatch named and the run refused)
+
+(1) THE ITEM-1255 REGRESSION ANCHORS: all 30 half gates + every joined form read of the recorded acts of the development record console reproduced EXACT (T_sum / T_SNR / T_LDA on all eleven pairings; the three the recorded acts of the development record empirical T_sum reproductions +0.5733 / +0.6830 / +0.2805; the two clamped-form reproductions +1.1456 / +2.8529; the rho_EVEN,NEG receipts; the Glass identity at 5e-4). (2) The projector constants +0.6707 / +0.7094 at the 4dp band 5e-5. (3) The census gates: prose 620 docs / 260,854 commits / strata B 363 / C 43 / A 210 / D 4 / parity 220/186 + 86/124 / arm 186 = 135 vs 51; code 400 / 113,238 / 298 vs 102 / odd 147 vs 53 / even 151 vs 49 / V_content 3,927; p2 750 / 310,799 / 85 / 247 / 9 / 418. (4) THE D3 SLICE CENSUS (fail-loud, the recorded acts of the development record counts): p1 200 (A 68 / B 119 / C 12 / D 1), p2-trace 110 (A 16 / B 60 / C 31 / D 3), p2-bait 110 (A 48 / B 62), p3 200 (A 78 / B 122) -- totals reconciling to A 210 / B 363 / C 43 / D 4 exact; the arm reconstruction gate (110 trace row-docs + 79 bait pins - 3 D = 186 exact).
+
+## THE CORE MATRIX (the recorded forms, the regression layer of the battery)
+
+T_sum = z_doc + z_tok; T_SNR = max(0, d_doc_EVEN) z_doc + max(0, d_tok_EVEN) z_tok; T_LDA per the recorded the recorded acts of the development record identity (w_doc = max(0, d_doc_EVEN - rho_EVEN,NEG d_tok_EVEN), w_tok symmetric) -- weights locked strictly on the even NEG halves, readouts strictly odd. THE READOUTS per pairing per split (pooled / B-vs-A / C-vs-A on the strata-carrying legs): pooled SMD (pop + n-1), midrank AUC, the Glass delta_NEG (identity cross-check at 5e-4), the POS + NEG tail fractions beyond mean_NEG + 2 sd_NEG, rho_EVEN,NEG + rho_ODD,NEG both printed (the odd reported, never used in weights), the n-guards printed on every C split.
+
+## THE NEW COLUMNS (the recorded acts of the development record pulls; all even-locked, all cells computed at the stamp)
+
+### D1: THE DUAL PRECISION JOIN (T_LDA_pool beside T_LDA_NEG)
+
+THE COVARIANCE-METRIC FIX: the recorded T_LDA optimizes the NEG-anchored (Glass) metric while the bar reads the POOLED SMD (the recorded acts of the development record verified mismatch; the P-ARM weights both positive, the doc half live in the pooled denominator). THE NEW FORM: each half re-standardized by its pairing's even POOLED sd (the even POS + NEG docs together, still zero odd leakage); d_doc_EVENpool / d_tok_EVENpool = the pooled SMDs of the pool-standardized halves over the pairing's even docs; rho_EVENpool = Pearson over the pairing's even docs (both classes); w_doc_pool = max(0, d_doc_EVENpool - rho_EVENpool d_tok_EVENpool), w_tok symmetric; read strictly odd. PRINTED BESIDE the recorded T_LDA on every pairing + every split, both metrics (the pooled SMD + the Glass delta) under both forms. THE CAVEAT COLUMNS PRINTED (receipts, never gates): the per-half spread ratios (POS sd / NEG sd) per pairing; the heteroscedasticity receipt named (sr != 1 means the pooled Fisher form itself an approximation); rho_EVENpool measured inside (never assumed from the odd-recorded readouts).
+
+### D2: THE INTRA-HALF CHANNEL WEIGHTING + THE SIGN-CONCORDANCE TABLE
+
+(a) THE CHANNEL-CORRELATION MATRIX, printed FIRST, before any reweighting: Pearson r_jk over each pairing's even docs, the 7 prose channels (K, margin, emitted_p, second_p, hedge_mass, content_mass, W) + the 10 code channels (the 7 + margin_content, H_content, zeta_content) -- the audit's collinearity premise (4 softmax-peak channels at r in [0.7, 0.95]) MEASURED, never assumed. (b) THE REWEIGHTED TOKEN HALVES as comparison columns: z_tok_SNR (w_k = max(0, d_k_EVEN) per channel, the weighted sum re-standardized on the pairing's even NEG docs); z_tok_LDA (the diagonal-shrunk precision weights w = (Sigma_EVEN + lambda I)^-1 delta_EVEN -- THE SHRINK GRID NAMED: lambda in {0.1, 1.0}, TWO cells, both computed, one ruled at the stamp). Each reweighted token half then feeds T_SNR / T_LDA / T_LDA_pool as comparison pairings (the channel-equal recorded halves the anchors). (c) THE PER-STRATUM SIGN-CONCORDANCE TABLE: every channel's even sign printed separately for B-vs-A and C-vs-A (prose + code), each flip flagged -- PURE DIAGNOSTIC; the split forms never one operating form (a deployed read never knows B from C).
+
+### D3: THE WITHIN-SLICE STANDARDIZATION (prose only)
+
+Each prose slice's docs z-scored on their OWN within-slice even stratum-A baseline (mean / sd over that slice's even A docs, n-1); the P-616-WALK + P-ARM pairings re-read with within-slice-standardized halves, printed BESIDE the recorded pooled-baseline reads; the column measures how much of the M_ce (+1.3068, 186 vs 124) vs McA (+2.0001, 70 vs 28) gap is inter-slice baseline shift. THE CENSUS fail-loud per the D3 gate above; the B-vs-A / C-vs-A splits carried under the within-slice form.
+
+### D4: THE the SideC sign pin PROMOTION + THE WINDOWED POOLING (the B-side columns)
+
+(a) the SideC sign pin AS A DOC-HALF COLUMN: the refined-tail walk feature as a doc half, even sign-pinned per leg -- prose (the recorded the recorded acts of the development record receipt direction) + code (the measured-dead inverse; the sign receipt printed, never a silent flip; the anti-shopping law riding). Fed to the core forms as comparison pairings; the B-vs-A / C-vs-A splits carried. (b) THE WINDOWED POOLING M_win: the peak rolling-window channel-equal token mean over L consecutive commits per doc -- THE WINDOW GRID NAMED: L in {16, 32, 64, 128}, FOUR cells, ALL computed, ONE ruled at the stamp (the audit's 64 an illustration, never a ruled value; the record's own walk window 32 a grid member). (c) THE WITHIN-DOC TOKEN SD (sigma_d) printed as a companion column. THE HONEST PREMISE NAMED: the localized-fault narrative (quiet failures fluent in setup, drifting in a bounded clause) UNMEASURED -- the SideC sign pin mid-band receipt CONSISTENT with it, never a proof; the columns measure whether any window localizes B signal, never assert the narrative.
+
+## THE ANTI-SHOPPING GRID (the entire named variant set; closed at the stamp, no sweeps beyond it)
+
+The column set = the core forms (3) + D1 (1) + the D2 token forms (2 x the lambda grid 2) + D3 (1) + D4 (the SideC sign pin 1 + the window grid 4 + sigma_d 1), crossed with the pairings + the splits as named. ALL cells' receipts compute at the stamp; ONE form per grid ruled at the stamps; the verdicts never inside the tool. Direction-shopping + window-sweeping beyond the grid the named forbidden act.
+
+## THE BAR READ + THE OPEN QUESTIONS CARRIED
+
+The measured deltas against the 2.0 value printed per form per column per split -- PRESENTED AT THE STAMPS, NEVER ADJUDICATED IN-TOOL (the recorded acts of the development record law). The open questions carried into the receipts: the C-vs-A reliability question (the guards + tails + NEG controls the instrument); the B-side value question (the SideC sign pin + windowed columns the candidates); the form question (T_LDA_pool at the spec); the logit-trio provenance question standing; the A2 W_U read behind the battery.
+
+## THE ACCEPTANCE (the instrument's own battery, before any real run)
+
+py_compile clean; the banned-token scan clean (--allow-mode); known-answer checks on constructed pools for every new operator (the pool-standardizer, the T_LDA_pool weight law, the rolling-window peak, the within-slice standardizer, the channel reweighting -- each against hand-computed values); determinism (the re-run console byte-identical); zero verdict tokens anywhere; every cache pin fail-loud; the memory law held (each leg freed before the next); the run refused on any gate mismatch, named, never silent.
+
+## THE RUN (offline, zero GPU, zero decodes, pure stdlib)
+
+One instrument, one console of record, shas at the run (the byte-count-before-hash law); the recorded acts of the development record run pattern (pure stdlib, offline from the caches of record only); the receipts presented at the stamps; the stamp rules the grids; the host's stamps decide.
+
+(offline paper act only, zero GPU, zero decodes, zero build hours; Oct 31 2026; the datum constant of the program unmoved (the datum form); no thresholds set, moved, or adjudicated; findings presented, never adjudicated )

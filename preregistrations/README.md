@@ -41,6 +41,7 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-13 | era-4 | [rw17-code-corpus-build-spec-fresh3](2026-10-13-rw17-code-corpus-build-spec-fresh3.md) | the RW-17 code corpus fresh3 build spec: the refinement's own 400-task adjudication population, the fresh3 manifest of record |
 | 2026-10-13 | era-4 | [rw17-prose-corpus-build-spec-fresh3](2026-10-13-rw17-prose-corpus-build-spec-fresh3.md) | the RW-17 prose corpus fresh3 build spec: the refinement's own 620-doc adjudication population, the emission-degeneration census rider |
 | 2026-10-13 | era-4 | [rw17-p2-corpus-build-spec-fresh3](2026-10-13-rw17-p2-corpus-build-spec-fresh3.md) | the RW-17 p2 corpus fresh3 build spec: the refinement's own 750-doc adjudication population, the fresh3 manifest of record |
+| 2026-10-13 | era-4 | [rw17-specificity-refinement](2026-10-13-rw17-specificity-refinement.md) | the RW-17 specificity refinement one-sheet: the S-C candidate, the successor-stamp act, the refinement questions of record |
 | 2026-10-15 | era-4 | [ap17-capture](2026-10-15-ap17-capture.md) | the attention-provenance capture: the routing-channel readout, the Gate 17 second witness, the feature set of record |
 | 2026-10-15 | era-4 | [ap17-capture-build-spec](2026-10-15-ap17-capture-build-spec.md) | the 17-AP capture build spec: the eager-attention capture fork, the per-step per-layer scalar reductions, the detection-only law |
 | 2026-10-15 | era-4 | [ap17-offline-join-readout-spec](2026-10-15-ap17-offline-join-readout-spec.md) | the 17-AP offline join readout spec: the capture-export join, the M-AP1 through M-AP6 measurements, the readings presentation |
@@ -65,6 +66,18 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-18 | era-2 | [per-population-band-decomposition](2026-10-18-per-population-band-decomposition.md) | the band-entanglement receipts act: the per-population per-band decomposition, the four cross-table cells |
 | 2026-10-18 | era-2 | [cross-conditioning](2026-10-18-cross-conditioning.md) | the step-8 final amendment: the cross-conditioning sheet, the polarity mirror, the walkthrough close |
 | 2026-10-19 | era-2 | [degenerate-output-view](2026-10-19-degenerate-output-view.md) | the comprehensive degenerate-output view: the 2-sigma baseline synthesis, the combining method |
+| 2026-10-20 | era-4 | [rc-percell-probe](2026-10-20-rc-percell-probe.md) | the RC per-cell probe: the residence-conditioned per-cell read, the v1 probe spec, the cell-strata questions |
+| 2026-10-20 | era-4 | [rc-lens-extension](2026-10-20-rc-lens-extension.md) | the RC lens-extension probe: the extended-lens read, the v1 probe spec, the residence-lens questions |
+| 2026-10-20 | era-4 | [rc-spectral-species](2026-10-20-rc-spectral-species.md) | the RC spectral conditional-code species sheet: the spectral species candidate, the conditional-code read |
+| 2026-10-20 | era-4 | [rc-kappa-contrast](2026-10-20-rc-kappa-contrast.md) | the RC kappa-contrast species sheet: the kappa contrast candidate, the cross-species read |
+| 2026-10-20 | era-4 | [rc-conjunction-depth](2026-10-20-rc-conjunction-depth.md) | the RC conjunction-depth species sheet: the conjunction-depth candidate, the depth read |
+| 2026-10-20 | era-4 | [rc-codev3](2026-10-20-rc-codev3.md) | the code-v3 species sheet: the third code species candidate, the pinned pre-register |
+| 2026-10-20 | era-4 | [rc-codev4](2026-10-20-rc-codev4.md) | the code-v4 species sheet: the fourth code species candidate, the pinned pre-register |
+| 2026-10-20 | era-4 | [rc-codev5](2026-10-20-rc-codev5.md) | the code-v5 species sheet: the fifth code species candidate, the pinned pre-register |
+| 2026-10-21 | era-4 | [rc-codev6](2026-10-21-rc-codev6.md) | the code-v6 pre-registration: the sixth code species candidate, the never-edited-after pin |
+| 2026-10-21 | era-4 | [rc-3miss-conversion](2026-10-21-rc-3miss-conversion.md) | the three-miss conversion pre-registration: the miss-band conversion read, the P-AA1 rung |
+| 2026-10-21 | era-4 | [rc-d2sat-conversion](2026-10-21-rc-d2sat-conversion.md) | the saturated D2 conversion pre-registration: the D2 saturation read, the AA1 roadmap phases |
+| 2026-10-21 | era-4 | [rc-b12-phaselane](2026-10-21-rc-b12-phaselane.md) | the B1/B2 phase-lane pre-registration: the phase-lane split, the AA1 roadmap phases |
 | 2026-10-21 | era-4 | [phase4-8b-build-lane](2026-10-21-phase4-8b-build-lane.md) | the 8B build lane: the four structural builds (the readout re-pin fork, the checker forks, the join fork, the census receipt amendment), the build discipline, the order ruling |
 | 2026-10-21 | era-4 | [phase4-8b-run-spec](2026-10-21-phase4-8b-run-spec.md) | the 8B rung master spec: the Phase-4 record lane, the 3B rung closed-skipped ruling, the walk-family handoff |
 | 2026-10-21 | era-4 | [phase4-8b-corpus-walk-inventory-spec](2026-10-21-phase4-8b-corpus-walk-inventory-spec.md) | the 8B corpus-lane and walk-inventory sheet: the v1 manifests ruling, the shared legs, the walk census of record |
@@ -78,6 +91,9 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-23 | era-4 | [math-arb-8b-refinement-spec](2026-10-23-math-arb-8b-refinement-spec.md) | the MATH ARB 8B refinement sheet: the species program sheet M3, the second mechanism refinement, the satisfaction-stamp law |
 | 2026-10-23 | era-4 | [math-abr-8b-refinement-spec](2026-10-23-math-abr-8b-refinement-spec.md) | the MATH ABR 8B refinement sheet: the species program sheet M4, the third mechanism refinement, the satisfaction-stamp law |
 | 2026-10-23 | era-4 | [math-asr-8b-refinement-spec](2026-10-23-math-asr-8b-refinement-spec.md) | the MATH ASR 8B refinement sheet: the species program sheet M5, the fourth mechanism refinement, the satisfaction-stamp law |
+| 2026-10-23 | era-4 | [rw17-m4-alarm-population-forensic](2026-10-23-rw17-m4-alarm-population-forensic.md) | the M4 alarm-population forensic: the phase-2 sequencing-map act, the alarm population census |
+| 2026-10-23 | era-4 | [rw17-standing-composite-ns](2026-10-23-rw17-standing-composite-ns.md) | the standing composite calibration normal-scores readout: the phase-3 completion receipt, the normal-scores calibration |
+| 2026-10-23 | era-4 | [rw17-horizon-composition](2026-10-23-rw17-horizon-composition.md) | the horizon composition candidate: the phase-4 sequencing-map act, the route-one mechanism sheet |
 | 2026-10-24 | era-4 | [phase4-8b-generation-fork](2026-10-24-phase4-8b-generation-fork.md) | the 8B generation fork: the model-id swap, the honest V2 negative, the _8b namespace with the load-bearing dump-form catch |
 | 2026-10-24 | era-4 | [phase4-8b-s2-join-fork](2026-10-24-phase4-8b-s2-join-fork.md) | the s2-8b join fork: the shared PP4 instrument, the pin-slot lifecycle, the census re-measurement law |
 | 2026-10-24 | era-4 | [phase4-8b-gate17c-run-spec](2026-10-24-phase4-8b-gate17c-run-spec.md) | the 17-C 8B run sheet: the code arm, the four open design questions resolved, the E' fault record contract |
@@ -85,6 +101,11 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-24 | era-4 | [phase4-8b-gate17p-run-spec](2026-10-24-phase4-8b-gate17p-run-spec.md) | the 17-P 8B run sheet: the prose verification oracle arm, the option set ruled at the recommendations, the PP1 through PP5 rungs |
 | 2026-10-24 | era-4 | [phase4-8b-gate17p2-run-spec](2026-10-24-phase4-8b-gate17p2-run-spec.md) | the 17-P2 8B run sheet: the p2corpus arm, the PP1 through PP5 rungs, the join option of record |
 | 2026-10-24 | era-4 | [phase4-8b-gate17ap-run-spec](2026-10-24-phase4-8b-gate17ap-run-spec.md) | the 17-AP 8B run sheet: the attention-provenance arm, the rental session assembly, the AP1 through AP5 rungs |
+| 2026-10-24 | era-4 | [code17c-count-at-kill](2026-10-24-code17c-count-at-kill.md) | the 17-C count-at-kill capture: the runaway-magnitude instrument amendment, the count-at-kill read |
+| 2026-10-24 | era-4 | [code17c-pattern-level-census](2026-10-24-code17c-pattern-level-census.md) | the 17-C pattern-level census: the executed-pattern instrument amendment, the count-at-kill sibling |
+| 2026-10-24 | era-4 | [prose-decode-join-calibration](2026-10-24-prose-decode-join-calibration.md) | the prose decode-side join calibration: the 17-P and 17-P2 1B lanes, the decode-side join read |
+| 2026-10-24 | era-4 | [coverage-ledger-readout](2026-10-24-coverage-ledger-readout.md) | the coverage-accounting readout: the cross-arm negative-class accounting join, the coverage read |
+| 2026-10-24 | era-4 | [silence-register-asymmetry](2026-10-24-silence-register-asymmetry.md) | the silence-register asymmetry readout: the refinement candidate (iii), the silence-register read |
 | 2026-10-25 | era-4 | [phase4-8b-w5-suite-walks](2026-10-25-phase4-8b-w5-suite-walks.md) | the W5 suite-walk rung: the fixture-suite prompts walked through the 8B, the converter + loader amendment, the census re-type |
 | 2026-10-28 | era-4 | [phase4-8b-theta-derivation](2026-10-28-phase4-8b-theta-derivation.md) | the 8B re-derivation battery: the exit criterion's model-profile entry, the clean-region arithmetic, the reading classes |
 | 2026-10-28 | era-4 | [theta8b-diagnostic](2026-10-28-theta8b-diagnostic.md) | the purpose-agnostic diagnostic tool: the emission-phase classer, the prefix-window cleanliness, the aliasing test |
@@ -92,13 +113,44 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-28 | era-4 | [theta8b-restoration-hook-diagnostic](2026-10-28-theta8b-restoration-hook-diagnostic.md) | the restoration-hook diagnostic: the band-mass receipts, the windowed-stride z, the rewind-anchor positions, the telemetry tuple |
 | 2026-10-28 | era-4 | [theta8b-rework](2026-10-28-theta8b-rework.md) | the rework sheet: the purpose rulings (the breaker, the strict early gate, the hybrid), the three verdict-shaped constructions, phase 1's close |
 | 2026-10-28 | era-4 | [theta8b-walk-revisit](2026-10-28-theta8b-walk-revisit.md) | the walk-detector revisit: the truth labels of record, the four-cell strata, the regrade questions, the reconciliation close |
+| 2026-10-28 | era-4 | [fix-the-builder](2026-10-28-fix-the-builder.md) | the fix-the-builder pre-registration: the act-3 spec of record, the builder repair act |
+| 2026-10-28 | era-4 | [phase4-8b-theta-acceptance-amendment](2026-10-28-phase4-8b-theta-acceptance-amendment.md) | the acceptance amendment: the theta 8B derivation battery, message 2 of the 3-message build act |
+| 2026-10-28 | era-4 | [phase4-8b-theta-control-amendment](2026-10-28-phase4-8b-theta-control-amendment.md) | the control amendment: the theta 8B derivation battery, message 3 of the 3-message build act |
 | 2026-10-28 | era-4 | [theta-rework-comprehensive-view](2026-10-28-theta-rework-comprehensive-view.md) | the theta rework view: the whole problem on one sheet, the depth-informed reading |
 | 2026-10-28 | era-4 | [theta-purpose-fork-depth](2026-10-28-theta-purpose-fork-depth.md) | the three-purpose depth view: the degeneration breaker, the strict exit gate, the emission-native hybrid |
+| 2026-10-29 | era-4 | [residence-pattern-read](2026-10-29-residence-pattern-read.md) | the residence-pattern read: the residence readout, the pattern questions of record |
+| 2026-10-29 | era-4 | [two-sided-exit-gate](2026-10-29-two-sided-exit-gate.md) | the two-sided exit-gate pre-registration: side R and side E, the four option rulings of record |
+| 2026-10-29 | era-4 | [streaming-event-monitors](2026-10-29-streaming-event-monitors.md) | the streaming event monitors pre-registration: the phase-1 closing act spec of record |
+| 2026-10-29 | era-4 | [streaming-event-monitors-phase2](2026-10-29-streaming-event-monitors-phase2.md) | the phase-2 fresh-leg censuses pre-registration: the held-out measurement act spec of record |
 | 2026-10-30 | era-4 | [cd1-arm-a-phase1-build-spec](2026-10-30-cd1-arm-a-phase1-build-spec.md) | the CD-1 arm A phase-1 build spec: the order of operations, the four builds authorized one at a time, the cache-pin law |
+| 2026-10-30 | era-4 | [cd1-arm-a-fabrication-separation](2026-10-30-cd1-arm-a-fabrication-separation.md) | the CD-1 arm A step-level fabrication-separation pre-registration: the one-sheet, the separation read |
+| 2026-10-30 | era-4 | [cd1-arm-a-b0-cohort-inventory](2026-10-30-cd1-arm-a-b0-cohort-inventory.md) | the CD-1 arm A B0 cohort inventory: the certification build, the one-sheet |
+| 2026-10-30 | era-4 | [cd1-arm-a-sheet-amendment-v1](2026-10-30-cd1-arm-a-sheet-amendment-v1.md) | the arm A sheet amendment: the B0 input re-pin |
+| 2026-10-30 | era-4 | [cd1-arm-a-sheet-amendment-v2](2026-10-30-cd1-arm-a-sheet-amendment-v2.md) | the arm A sheet amendment v2: the AA1 re-bind, the raw_gap recognition |
+| 2026-10-30 | era-4 | [cd1-arm-a-sheet-amendment-v3](2026-10-30-cd1-arm-a-sheet-amendment-v3.md) | the arm A sheet amendment v3: the position-aware resolution rule, the pre-build pin |
+| 2026-10-31 | era-4 | [prose17p-unified](2026-10-31-prose17p-unified.md) | the prose17p pin and unified export pre-registration: the pin act, the unified export law |
+| 2026-10-31 | era-4 | [code-leg-doc-token](2026-10-31-code-leg-doc-token.md) | the code-leg doc-level and token-level pre-registration: the doc-level read, the token-level read |
+| 2026-10-31 | era-4 | [external-audit-boundary](2026-10-31-external-audit-boundary.md) | the external-audit boundary check: the first audit door, written before any compute |
+| 2026-10-31 | era-4 | [extremal-token-pooling](2026-10-31-extremal-token-pooling.md) | the extremal token pooling: test door 1, written before any compute |
+| 2026-10-31 | era-4 | [disjunctive-routing-envelope](2026-10-31-disjunctive-routing-envelope.md) | the disjunctive routing envelope: test door 2, written before any compute |
+| 2026-10-31 | era-4 | [carrier-core-composite](2026-10-31-carrier-core-composite.md) | the carrier-core composite: test door 3, written before any compute |
+| 2026-10-31 | era-4 | [neg-baseline-delta](2026-10-31-neg-baseline-delta.md) | the neg-baseline delta readout: test door 4, written before any compute |
+| 2026-10-31 | era-4 | [audit2-boundary](2026-10-31-audit2-boundary.md) | the second external audit boundary check: written before the verification instrument runs |
+| 2026-10-31 | era-4 | [audit3-boundary](2026-10-31-audit3-boundary.md) | the third external audit boundary check: written before the verification instrument runs |
+| 2026-10-31 | era-4 | [fulltrace-extraction](2026-10-31-fulltrace-extraction.md) | the full-trace extraction act: the extraction spec, written before the instrument runs |
+| 2026-10-31 | era-4 | [audit4-boundary](2026-10-31-audit4-boundary.md) | the fourth audit boundary check: the stamp directive, written before the verification instrument runs |
+| 2026-10-31 | era-4 | [audit5-boundary](2026-10-31-audit5-boundary.md) | the fifth audit boundary check: the join-directive response, written before the verification instrument runs |
+| 2026-10-31 | era-4 | [join-bar-read](2026-10-31-join-bar-read.md) | the join and bar read: the first bar read of the program, written before the join instrument runs |
+| 2026-10-31 | era-4 | [battery-read](2026-10-31-battery-read.md) | the battery across legs: the across-leg readout, written before the battery instrument runs |
+| 2026-10-31 | era-4 | [tjoint-read](2026-10-31-tjoint-read.md) | the T_joint combined read: the 3-coordinate combined instrument, written before it builds or runs |
+| 2026-11-01 | era-4 | [tjoint-v2](2026-11-01-tjoint-v2.md) | the TJT v2 pre-registration: option B, two tracks, the forwarded stamp directive |
+| 2026-11-02 | era-4 | [tjoint-trackc](2026-11-02-tjoint-trackc.md) | the track C pre-registration sheet v1.2: the C-400 adequacy act, the within-class inner product, the fused mechanic |
+| 2026-11-02 | era-4 | [tjoint-trackc-v122](2026-11-02-tjoint-trackc-v122.md) | the track C pre-registration sheet v1.2.2: the hygiene amendment, the within-roster exact-duplicate census |
 | 2026-11-02 | era-4 | [stage1-accumulator](2026-11-02-stage1-accumulator.md) | the Stage-1 forward-pass accumulator: the trip-line slot, the checkpoint grid, the prefix standardization, the envelope, the math fold |
 | 2026-11-02 | era-4 | [stage1-accumulator-amendment](2026-11-02-stage1-accumulator-amendment.md) | the accumulator amendment v1.1: the corrected baseline, the scale corrections, the thin join, the look-window sub-slot |
 | 2026-11-06 | era-4 | [splitter](2026-11-06-splitter.md) | the ingress demultiplexer: the two-tier regime tripwire, the entry marks, the roles' in-band derivability, the statement-onset clock |
 | 2026-11-06 | era-4 | [accumulator-streaming](2026-11-06-accumulator-streaming.md) | the streaming accumulator legs, the code and prose seats |
+| 2026-11-06 | era-4 | [r-entry4](2026-11-06-r-entry4.md) | the R-ENTRY4 pre-registration: the live in-band exit-gate wiring sheet, the entry stamp's own act |
 | 2026-11-07 | era-4 | [math-midwalk](2026-11-07-math-midwalk.md) | the mid-walk math form, the forward door's own sheet |
 | 2026-11-09 | era-4 | [hook](2026-11-09-hook.md) | the restoration hook, the live position law's seat |
 | 2026-11-09 | era-4 | [stage2-mixedregime](2026-11-09-stage2-mixedregime.md) | the mixed-regime ground truth, the construction law both routes |
