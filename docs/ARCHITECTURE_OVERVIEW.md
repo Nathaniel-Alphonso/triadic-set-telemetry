@@ -1,6 +1,6 @@
 # The Triadic Set: Architectural Overview, Runtime Governance from Ingress to Output
 
-This document extends the original technical white paper (preserved verbatim as `docs/ARCHITECTURE_OVERVIEW_v1.md`) from the four-tier interdiction design to the architecture as it stands today: the full runtime gate map, the detector and verification programs built around it, the multi-turn interface gates, and the measured-posture layer that rides above all of it. As in the original, the exact dynamic threshold calculus and closed-form transformations remain a protected black box; everything below describes *what each component does and why it exists*, at the altitude at which it is published.
+This document extends the original technical white paper (preserved verbatim as `docs/ARCHITECTURE_OVERVIEW_v1.md`) from the four-tier interdiction design to the architecture as it stands today: the full runtime gate map, the detector and verification programs built around it, the multi-turn interface gates, the deployment design targeting, and the measured-posture layer that rides above all of it. As in the original, the exact dynamic threshold calculus and closed-form transformations remain a protected black box; everything below describes *what each component does and why it exists*, at the altitude at which it is published.
 
 ---
 
@@ -131,6 +131,53 @@ The forward-pass gates bound degenerate trajectories; they do not floor per-turn
 
 ---
 
+## Deployment Design Targeting
+
+The testing program in this record exists to prove one thing on instrumented single-stream hardware. The forward pass is modulable. Structural anomalies can be detected, actuated against, and recovered from inside the execution graph itself, reliably, with a receipt for every actuation. Industry practice treats the forward pass as an opaque path where tokens enter, tokens emerge, and whatever goes wrong gets handled afterward at the application tier, once the compute is already spent. The prototype documented here closes that gap at the bench, and its scripts and calibration outputs constitute a handoff. They define where in the graph modulation happens, when it is warranted, and what is modulated, in a form that systems engineers can take directly into bare-metal integration. This section describes what that handoff is aimed at, covering the serving regime the architecture targets, the engine that would receive it, and the ordered work that connects the bench to the rack. The testing program has kept scaled operations in view from the start, and the deployment design is the standing statement of the end goal.
+
+### The Principle: Two Planes, Deliberately Separable
+
+The deployment design rests on a single principle. Every act of governance frees capacity. The runtime gates decide what to sever, when, and where, and the deployment engine converts what they free into throughput. The two planes are deliberately separable. The calibration mathematics decides what to sever, and it is what this record protects; the engine is standard systems engineering, reproducible by any competent systems team, and the record claims its ground in the mathematics alone. Each plane completes the other, with the mathematics giving the engine its decisions and the engine giving the mathematics its scale. The deployment design is the second half of one architecture, and the prototype is the proof of the first half.
+
+### What the Record Already Stands Behind
+
+The measured anchor is qualitative, and it is enough. Interdiction ends degenerate walks at a fraction of the length they would otherwise run, and every exit or recovery releases its key-value cache and compute slots earlier than natural termination would. The savings are real at the bench. Harvesting them across a fleet is the engine's work, described below at the design level, and the measured posture travels with each output as its receipt, telling the serving layer in deployment that a freed slot is legitimately free.
+
+### The Mechanism Family, at Functional Altitude
+
+- **Block-level retirement.** A severed walk stops burning cycles immediately. Its execution units are marked dead at the silicon level and released for reuse.
+- **Device-side key-value reclamation.** The severed walk's cache blocks return to a ledger resident on the accelerator itself, unmapped in place, entirely on-device.
+- **Dynamic repacking under ragged batch masking.** The next queued request begins its prefill in the freed slots, mid-pass, airgapped in fast on-chip memory so that sequences at different lengths and layers stay fully isolated from one another.
+- **The lock-free device ledger.** Scheduling authority lives in a lock-free structure in high-bandwidth memory. The accelerator schedules itself.
+- **Captured execution paths.** Launch latency collapses into pre-captured execution graphs, keeping every batch reformation fast under the dynamic ledger.
+
+This mechanism family belongs to the continuous-batching and chunked-prefill lineage the serving industry already runs, and the stated delta is precise. Industry schedulers reclaim capacity at iteration boundaries and on natural completion, orchestrated from the host, while this design reclaims mid-pass, on interdiction, device-side, the moment governance frees it. The interdiction creates freed capacity earlier than natural completion ever would, and the engine converts it.
+
+### The Hardware Targeting
+
+The design targets a hardware property. It needs a single coherent scale-up fabric domain large enough to hold the ledger and its reclaimed cache blocks at fabric latency, high-bandwidth memory headroom to backfill into, and liquid cooling to sustain the density. Current instances of the property include the GB200 NVL72, GB300 NVL72, and Vera Rubin NVL72 rack classes on NVLink, alongside the Helios rack class on the open UALink standard. Announced domains wider still, spanning multiple racks under one fabric, are strictly favorable to the design, since the ledger gains habitat as the domain widens. Stating the targeting as a property requirement lets it outlive any single product cadence.
+
+### The Integration Path: What Would Need to Be Built
+
+The work is presented as an ordered sequence, with each phase's dominant risk named. The order is the content, and every phase stands as a future adjudicating act, sequenced by dependency alone.
+
+1. **The interceptor kernels.** The evaluation mathematics moves out of the test harness and into fused kernels that execute mid-forward-pass, reading the same activations the harness reads, with injection points mapped so that the governed model remains bit-identical below threshold. The dominant risk is flag propagation. Broadcasting a sequence's death across streaming multiprocessors without a host-mediated synchronization point reaches below tile-level DSLs into PTX-level atomics, and a mis-sequenced flag read fails as a silently stalled warp rather than a raised error.
+2. **The device-side ledger.** Scheduling authority moves from the host to a lock-free ledger in high-bandwidth memory, with a memory manager that reclaims cache blocks in place. Contention dominates this phase. Two multiprocessors claiming the same freed block corrupt state, and the resulting illegal access surfaces far from the race that produced it, which stretches debugging across the whole memory hierarchy.
+3. **Repacking under ragged masking.** Freed slots are backfilled mid-pass by queued requests, airgapped in on-chip memory. The binding constraint is the design's own economics. An airgap check costing more than the early exits it protects returns the system to the idle-padding baseline it was built to remove, so the block-sparse mask is tuned until the tensor cores stay saturated.
+4. **Captured execution and enterprise wrapping.** CUDA graph capture collapses per-launch driver overhead into pre-compiled execution paths, and the engine is wrapped behind the existing surface so that downstream layers see an unchanged interface.
+
+Two integration vectors exist, stated as design options. Clean-room integration builds on pristine base weights in an isolated, unfragmented memory environment, which keeps profiling deterministic and debugging fast. Active-state integration enters a live fleet with adapters, endpoints, and traffic preserved, paying for that continuity with a serialized, regression-heavy path. Neither has been run. The engine build and the interdiction mathematics validate independently and bolt together late, the same separability the two planes claim.
+
+### What Crosses the Bridge, and What Must Be Re-Earned
+
+From the bench, the transferable properties are the calibration discipline with thresholds re-derived per model, assumption-free; the gate set at functional altitude; dormancy by default, with bit-identical behavior wherever governance is not warranted; the receipt posture; and determinism. These are properties of the mathematics, carried onto any substrate. The serving regime carries its own numbers, and every throughput, concurrency, and footprint figure belongs to it, to be earned by a serving harness that does not yet exist. The deployment guards already in the gate map (G8, G10) govern what is allowed to enter and spend, while this design governs how freed capacity is spent, extending the same spend-discipline to fleet scale.
+
+### The Honesty Clause
+
+All serving-regime figures in this architecture are design targets, held until a serving harness exists and earns them, the same discipline the interface gates hold for multi-turn numbers. The prototype proves the forward pass is modulable. The deployment design states where that proof is aimed. The serving regime alone can adjudicate the rest.
+
+---
+
 ## Evaluation Rig & Model Ladder
 
 | Parameter / Dimension | Configuration Specification |
@@ -140,7 +187,7 @@ The forward-pass gates bound degenerate trajectories; they do not floor per-turn
 | **Evaluation Benchmarks** | MMLU, GSM8K, HumanEval/MBPP, plus dedicated prose and sycophancy corpora (published in `corpora/`) |
 | **Sampling Strategy** | Deterministic greedy decoding for the program's generation legs; the founding Era-2 evaluation scored MMLU by loglikelihood and sampled its GSM8K generation leg at temperature 0.8 under a 256-new-token cap |
 | **Governance Modes** | Per-gate toggles: every gate individually switchable, dormant-by-default verified |
-| **Regimes** | **A**: single-pass generation (all runtime gates); **B**: multi-turn deployment (interface gates) |
+| **Regimes** | **A**: single-pass generation (all runtime gates); **B**: multi-turn deployment (interface gates); **C**: fleet serving (design targeting, no harness yet) |
 
 The model ladder is a discipline, not a formality: every monitor and gate family must re-earn its separation at each scale, and calibration is re-derived per model. Nothing transfers by assumption.
 
