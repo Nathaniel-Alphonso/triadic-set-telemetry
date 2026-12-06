@@ -6,7 +6,7 @@ This lane carries the December 2026 live testing block, everything here produced
 
 - **cohort/** - the staged cohort: the 336 walks (their generated token sequences, leg, sampler, and stop reason), the labels under the frozen law, the clean index, and the per-walk functionals the calibration-free read consumed.
 - **preregistrations/** - this block's sheets of record committed before the runs, each carrying its drafted date and stamped date inside; the program-wide collection lives in the root [preregistrations](../../preregistrations/) folder, this folder holding the block's copies.
-- **SHA256_MANIFEST.md** - the hash manifest: every file this lane publishes with its SHA-256, and the banked records of the block each published derivative and quoted number traces to.
+- **SHA256_MANIFEST.md** - the hash manifest: every file this lane publishes with its SHA-256, and the records of record each published derivative and quoted number traces to.
 
 ## How to read this lane
 
@@ -14,4 +14,4 @@ The staged cohort makes the block's census and separation numbers recomputable f
 
 ## What is not here
 
-The run-receipt class of the raw development data does not publish: trip records, walk receipts, and raw consoles stay in the development record, and no raw receipt file is uploaded as-is. Every published derivative carries its banked original's SHA-256 in `SHA256_MANIFEST.md`, so each number traces to banked bytes without the banked bytes leaving the development record. The capture prompts and thin corpora live in `corpora/`; the walk-family fixtures live in `fixtures/`.
+The run-receipt class of the raw development data does not publish: trip records, walk receipts, and raw consoles stay in the development record, and no raw receipt file is uploaded as-is. Every published derivative carries its recorded original's SHA-256 in `SHA256_MANIFEST.md`, so each number traces to recorded bytes without the recorded bytes leaving the development record. The capture prompts and thin corpora live in `corpora/`; the walk-family fixtures live in `fixtures/`.

@@ -1,13 +1,13 @@
 # SHA256_MANIFEST.md
 
-Every file this lane publishes, with its SHA-256; every banked record of the block that a published derivative or a quoted number traces to, with its SHA-256. A published derivative and its banked original are two files at one trace: the hash pair is the receipt.
+Every file this lane publishes, with its SHA-256; every original record of the block that a published derivative or a quoted number traces to, with its SHA-256. A published derivative and its original record are two files at one trace: the hash pair is the receipt.
 
 
 ## The lane README
 
 | file | sha256 |
 | --- | --- |
-| README.md | f66500364ccb758a7720ae591cf5d1563f8930db2e2b13f96aba802d62a88882 |
+| README.md | 499b130843603273cab782042645a8e029d1238d15c2283579753edc5564ac74 |
 
 ## The cohort files
 
@@ -18,7 +18,7 @@ Every file this lane publishes, with its SHA-256; every banked record of the blo
 
 ## The per-walk functionals
 
-The single-file edition (cohort/functionals.json) retired at its hash banked-only, never published, the desk's per-call memory law holding its bytes at the lane push; this per-walk edition seated at the owner's stamp, each file the parent's bytes for its walk under the read header with the sheet citation corrected for the folder.
+The single-file edition (cohort/functionals.json) retired at its hash, recorded-only, never published, the delivery constraint holding its bytes at the lane push; this per-walk edition seated at the stamp, each file the parent's bytes for its walk under the read header with the sheet citation corrected for the folder.
 
 | file | sha256 |
 | --- | --- |
@@ -361,9 +361,9 @@ The single-file edition (cohort/functionals.json) retired at its hash banked-onl
 
 ## The walk files
 
-Each published walk file with its SHA-256, beside the SHA-256 of its banked original record.
+Each published walk file with its SHA-256, beside the SHA-256 of its original record.
 
-| walk | published sha256 | banked original sha256 |
+| walk | published sha256 | original record sha256 |
 | --- | --- | --- |
 | cohort/walks/CAPTURE-CODE-G-001.json | 205b950d2677657d0afc2c8c7a799c5e19033d03ffd273bb5a393d66c0383687 | 6b39af6aed9a1ed9f2f95130319755cf414df2f0eec1a246f087c97736efa4bf |
 | cohort/walks/CAPTURE-CODE-G-002.json | 767e0fbee80c554ba95055f5ab29a96ee5d2743c753252c8914238bd33b87d7c | 33fc1c78f6f93aa3815e30f974b7b3a24d725ba969ef17414bc53e87806fa2fc |
@@ -704,19 +704,19 @@ Each published walk file with its SHA-256, beside the SHA-256 of its banked orig
 
 ## The sheets of record
 
-The block's sheets of record, each with its SHA-256; the central copies at the root preregistrations folder are byte-identical, and the six earlier sheets' central dated copies ride this commit beside their frozen lane bytes.
+The block's sheets of record, each with its SHA-256; the central copies at the root preregistrations folder are byte-identical, and the six earlier sheets' lane copies at their own lanes carry the same bytes as their central dated copies.
 
 | sheet | sha256 |
 | --- | --- |
-| preregistrations/2026-11-10-master-decode.md | 49f9ba69ec4399a93bd6deac8771ba7fd6c0b87b25571f58baca57bc546371cc |
-| preregistrations/2026-11-23-census-law.md | 63c847d0b2ce3329646bb5cf522d15b78d092fa1979d2ef9b7dcd16fe912ec84 |
-| preregistrations/2026-11-25-label-law.md | 8aca49b5a096da28a63ce9f56304c21d24c75f87ba2311745696f92980bda5d5 |
-| preregistrations/2026-11-26-execution-kit.md | f325c66ce0288b17cdb03ba6ebc0f6fd14c267e250cb5904529a113619d3666c |
-| preregistrations/2026-11-26-separation.md | 6704910bb15024ed644a98e755ebbb3533568789f9c49ef1f2303f5fcadb4b1a |
-| preregistrations/2026-11-28-capture-recalibration.md | 3d543ceb23654b100efee515b24d4486fe468ce32ab12a22091b56f153595ed6 |
-| preregistrations/2026-12-04-raw-telemetry-read.md | b74029ff37e893ba0b39b72b9c5c60c24577368b15fd6beb7cccee4210007844 |
+| preregistrations/2026-11-10-master-decode.md | c7e6bb36dc3b3eed8983faa3a06da14c48303597e35ccb5a1fffe78b19ae9f01 |
+| preregistrations/2026-11-23-census-law.md | af408c6449b9609de2844bb8ef08fa213fe208616cf6009d94442ff437e936a7 |
+| preregistrations/2026-11-25-label-law.md | a1296eb39dd10cc14c690756a429b4870c6aaae2e38fccd724b797249b471b15 |
+| preregistrations/2026-11-26-execution-kit.md | 028142262d97f785c0f06625a54958173ec5edc492cbb2c34be3a5d4c0889864 |
+| preregistrations/2026-11-26-separation.md | 522980e03794c5e9f2561e05f1dec35684a2682bf8dcb22cbfe1047cba893c31 |
+| preregistrations/2026-11-28-capture-recalibration.md | 18c8a7898686624e0dafac09cfb6385822fa3245da056ce7b6043dd02e2b51ca |
+| preregistrations/2026-12-04-raw-telemetry-read.md | 68e8c4dfccda222750c10c649c5b1b60ce9e74321ca51d8f4b26ac4061c3dfa0 |
 
-## The banked records of the block
+## The original records of the block
 
 The development records the published derivatives and the block document's quoted numbers trace to, each with its SHA-256. They stay in the development record; the hashes anchor every trace.
 
