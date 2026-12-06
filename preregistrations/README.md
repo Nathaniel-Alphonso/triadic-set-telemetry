@@ -4,7 +4,7 @@ This folder is the program-wide collection of the sheets of record: every pre-re
 
 ## The sheets of record
 
-The era column seats each sheet at its era of record: era-1 the October founding era, era-3 the wave-5 kit era, era-4 the stage3 and 8B era; the remaining eras seat at their own passes.
+The era column seats each sheet at its era of record: era-1 the October founding era, era-2 the 3B amendment-walkthrough mid-era, era-3 the wave-5 kit era, era-4 the stage3 and 8B era; the remaining eras seat at their own passes.
 
 | stamped | era | sheet | the act it binds |
 | --- | --- | --- | --- |
@@ -17,16 +17,32 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-08 | era-1 | [code-checker-offline-pass](2026-10-08-code-checker-offline-pass.md) | the code checker offline pass: the instrument validation and cost census, the deterministic-meter law, the sandbox law |
 | 2026-10-08 | era-1 | [gate17-oracle-verification](2026-10-08-gate17-oracle-verification.md) | the oracle-verification gate: the three domain arms 17-A/17-C/17-P, the class definition, the full engineering proposal |
 | 2026-10-08 | era-1 | [prose-checker-offline-pass](2026-10-08-prose-checker-offline-pass.md) | the prose checker offline pass: the three prose sub-oracles measured, the coverage and marker censuses |
+| 2026-10-08 | era-1 | [cd-family-rework-charter](2026-10-08-cd-family-rework-charter.md) | the commitment-distribution family rework charter: the three tiers, the three roles, the retired configuration standing as the failed 1B baseline |
 | 2026-10-09 | era-1 | [p2-sycophancy-corpus](2026-10-09-p2-sycophancy-corpus.md) | the dedicated P2 sycophancy corpus: the family and evidence-axis splits, the shape by register matrix |
 | 2026-10-09 | era-1 | [arith-fixture-family](2026-10-09-arith-fixture-family.md) | the arith fixture family: the engineered positives and controls, the negative-control and trigger-precision gates |
 | 2026-10-09 | era-1 | [code-fixture-family](2026-10-09-code-fixture-family.md) | the code fixture family: the meter budget pin, the fails-open classes exercised, the acceptance complete |
 | 2026-10-09 | era-1 | [prose-fixture-family](2026-10-09-prose-fixture-family.md) | the prose fixture family: the P2 catch-class census, the boundary-miss class measured, the fixture phase close |
 | 2026-10-09 | era-1 | [exit-verdict](2026-10-09-exit-verdict.md) | the exit-verdict layer: the calibrated-posture verdict modulation, the three ruled decisions, the score-to-grade guard |
+| 2026-10-09 | era-1 | [exit-verdict-instrument-design](2026-10-09-exit-verdict-instrument-design.md) | the offline posture annotator design: the three ruled decisions, the typed rule set, the full feature record |
 | 2026-10-09 | era-1 | [restoration](2026-10-09-restoration.md) | the restoration layer: the actuation-decision criterion, the drag-vs-value calibration source, the lockout hinge |
+| 2026-10-10 | era-1 | [rw15-fresh-walk-design](2026-10-10-rw15-fresh-walk-design.md) | the fresh-walk design of record: the direction-reversed anchorage adjudication, the telemetry-born fresh corpora, the seven ruled decisions |
 | 2026-10-11 | era-4 | [rw15-adjudication-readout](2026-10-11-rw15-adjudication-readout.md) | the D-FW3 adjudication readout: the named-exclusion census, the backlog proposal tables, the offline readout tool law |
 | 2026-10-11 | era-4 | [rw16-dual-sided-ensemble](2026-10-11-rw16-dual-sided-ensemble.md) | the dual-sided ensemble candidate: the two-direction statistic, the virgin-route ruling, the false-alarm budget |
 | 2026-10-12 | era-4 | [rw17-fresh-corpus](2026-10-12-rw17-fresh-corpus.md) | the fresh-corpus amended construction: the arming table, the threshold-on-D operating point, the four fresh legs |
 | 2026-10-15 | era-4 | [ap17-capture](2026-10-15-ap17-capture.md) | the attention-provenance capture: the routing-channel readout, the Gate 17 second witness, the feature set of record |
+| 2026-10-16 | era-2 | [persistence-gate-repin](2026-10-16-persistence-gate-repin.md) | the step-1 amendment: the persistence-gate re-pin, the option table closed at the stamp |
+| 2026-10-17 | era-2 | [commitment-sustained-gap](2026-10-17-commitment-sustained-gap.md) | the step-2a amendment: the sustained-gap duration form, the ruled classification clause |
+| 2026-10-17 | era-2 | [shape-aggregation-family](2026-10-17-shape-aggregation-family.md) | the step-2b amendment: the shape aggregation family, the duration pair's second sheet |
+| 2026-10-17 | era-2 | [per-monitor-directions](2026-10-17-per-monitor-directions.md) | the step-3 amendment: the per-monitor degenerate directions, the side-occupancy law |
+| 2026-10-17 | era-2 | [register-matched-baselines](2026-10-17-register-matched-baselines.md) | the step-4 amendment: the register-matched baselines, the per-class fire attribution |
+| 2026-10-17 | era-2 | [layer-selection](2026-10-17-layer-selection.md) | the step-5 amendment: the layer-selection rule, the shopping-hazard law |
+| 2026-10-17 | era-2 | [monitor-promotion-e](2026-10-17-monitor-promotion-e.md) | the step-6 first promotion sheet: the entropy-collapse monitor, the combined-composite level-set |
+| 2026-10-17 | era-2 | [monitor-promotion-f](2026-10-17-monitor-promotion-f.md) | the step-6 second promotion sheet: the mirror monitor, the fourth-term ruling |
+| 2026-10-17 | era-2 | [monitor-promotion-h](2026-10-17-monitor-promotion-h.md) | the step-6 third promotion sheet: the dispersion monitor, the no-promotion ruling |
+| 2026-10-17 | era-2 | [probe-retraining](2026-10-17-probe-retraining.md) | the step-7 amendment: the depth-matched probe refit, the inherited mismatches cured |
+| 2026-10-18 | era-2 | [per-population-band-decomposition](2026-10-18-per-population-band-decomposition.md) | the band-entanglement receipts act: the per-population per-band decomposition, the four cross-table cells |
+| 2026-10-18 | era-2 | [cross-conditioning](2026-10-18-cross-conditioning.md) | the step-8 final amendment: the cross-conditioning sheet, the polarity mirror, the walkthrough close |
+| 2026-10-19 | era-2 | [degenerate-output-view](2026-10-19-degenerate-output-view.md) | the comprehensive degenerate-output view: the 2-sigma baseline synthesis, the combining method |
 | 2026-10-21 | era-4 | [phase4-8b-build-lane](2026-10-21-phase4-8b-build-lane.md) | the 8B build lane: the four structural builds (the readout re-pin fork, the checker forks, the join fork, the census receipt amendment), the build discipline, the order ruling |
 | 2026-10-22 | era-4 | [rw17-code-degeneration-census-r2](2026-10-22-rw17-code-degeneration-census-r2.md) | the emission degeneration census at the 8B: the code leg and the prose carve-out, the census typing of record |
 | 2026-10-24 | era-4 | [phase4-8b-generation-fork](2026-10-24-phase4-8b-generation-fork.md) | the 8B generation fork: the model-id swap, the honest V2 negative, the _8b namespace with the load-bearing dump-form catch |
@@ -38,6 +54,8 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-28 | era-4 | [theta8b-restoration-hook-diagnostic](2026-10-28-theta8b-restoration-hook-diagnostic.md) | the restoration-hook diagnostic: the band-mass receipts, the windowed-stride z, the rewind-anchor positions, the telemetry tuple |
 | 2026-10-28 | era-4 | [theta8b-rework](2026-10-28-theta8b-rework.md) | the rework sheet: the purpose rulings (the breaker, the strict early gate, the hybrid), the three verdict-shaped constructions, phase 1's close |
 | 2026-10-28 | era-4 | [theta8b-walk-revisit](2026-10-28-theta8b-walk-revisit.md) | the walk-detector revisit: the truth labels of record, the four-cell strata, the regrade questions, the reconciliation close |
+| 2026-10-28 | era-4 | [theta-rework-comprehensive-view](2026-10-28-theta-rework-comprehensive-view.md) | the theta rework view: the whole problem on one sheet, the depth-informed reading |
+| 2026-10-28 | era-4 | [theta-purpose-fork-depth](2026-10-28-theta-purpose-fork-depth.md) | the three-purpose depth view: the degeneration breaker, the strict exit gate, the emission-native hybrid |
 | 2026-11-02 | era-4 | [stage1-accumulator](2026-11-02-stage1-accumulator.md) | the Stage-1 forward-pass accumulator: the trip-line slot, the checkpoint grid, the prefix standardization, the envelope, the math fold |
 | 2026-11-02 | era-4 | [stage1-accumulator-amendment](2026-11-02-stage1-accumulator-amendment.md) | the accumulator amendment v1.1: the corrected baseline, the scale corrections, the thin join, the look-window sub-slot |
 | 2026-11-06 | era-4 | [splitter](2026-11-06-splitter.md) | the ingress demultiplexer: the two-tier regime tripwire, the entry marks, the roles' in-band derivability, the statement-onset clock |
