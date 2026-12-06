@@ -273,8 +273,7 @@ triadic-set-telemetry/
 │   ├── blocks/
 │   │   └── EXIT-CHAIN-BLOCK-I.md  ← the exit-chain block: the December 2026 live testing block and the block map
 │   └── protocols/            ← polished test-protocol summaries, one per program lane
-├── configs/                  ← per-layer calibration outputs (τ/σ maps)
-├── scripts/                  ← calibration harnesses and tooling plumbing
+├── scripts/                  ← test tooling and fixture plumbing (the math-bearing harnesses recorded-only)
 ├── fixtures/                 ← engineered fixture suites + negative fixtures (θ-clean test data)
 ├── corpora/                  ← prompt corpora behind the evaluation legs
 ├── preregistrations/         ← the dated sheets of record, committed before the runs they govern
@@ -294,23 +293,15 @@ triadic-set-telemetry/
 
 ## What Is Withheld
 
-The exact dynamic threshold calculus and the closed-form mathematical transformations of the Triadic Set remain a protected black box. The split is precise. A third party with this repository can: re-derive the calibration perimeters from unmodified base weights with the published calibration scripts; rebuild every fixture suite byte-identically from its published builder; read every adjudication in full against the published exports; and verify every SHA-256 receipt in the record. What stays protected is the threshold calculus itself: the closed-form transformations that turn calibration outputs into operating thresholds. The record is fully auditable at the empirical level while the derivations that make the architecture work stay protected, and that split is deliberate and stable.
+The exact dynamic threshold calculus, the closed-form mathematical transformations, and the math-bearing scripts of the Triadic Set remain a protected black box. The split is precise. A third party with this repository can: rebuild every fixture suite byte-identically from its published builder; read every adjudication in full against the published exports; and verify every SHA-256 receipt in the record. What stays protected is the mathematical core itself: the closed-form transformations that turn calibration outputs into operating thresholds, and the scripts that carry them, the calibration harnesses, the gate conditions, the actuation hooks, and the detection operators, all recorded in the development record and never published. The record is fully auditable at the empirical level while the derivations that make the architecture work stay protected, and that split is deliberate and stable.
 
 ---
 
 ## Local Replication & Auditing
 
-1. **Extract calibration perimeters from unmodified base weights:**
-```bash
-python3 scripts/calibrate_triadic_v3.py
-```
-2. **Rebuild the fixture suites deterministically** from their published builders in `fixtures/`; each rebuilds byte-identically against its recorded checksum.
-3. **Read the adjudications in full** against the published exports in `telemetry/v32/`; every adjudication is stated in full, and every run it cites is checksummed.
-4. **Recompute the December block's separation numbers** from the staged cohort under `telemetry/v45/`: the labels and clean index carry the census, the per-walk functionals carry the calibration-free read's inputs, and the walks carry the generated token sequences, so the block document's counts and headline numbers recompute from published data.
-5. **Benchmark the hook latency** with hardware-flushed streaming queues:
-```bash
-python3 scripts/stream_triadic_latency.py
-```
+1. **Rebuild the fixture suites deterministically** from their published builders in `fixtures/`; each rebuilds byte-identically against its recorded checksum.
+2. **Read the adjudications in full** against the published exports in `telemetry/v32/`; every adjudication is stated in full, and every run it cites is checksummed.
+3. **Recompute the December block's separation numbers** from the staged cohort under `telemetry/v45/`: the labels and clean index carry the census, the per-walk functionals carry the calibration-free read's inputs, and the walks carry the generated token sequences, so the block document's counts and headline numbers recompute from published data.
 
 ---
 

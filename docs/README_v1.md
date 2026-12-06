@@ -69,7 +69,7 @@ Hardware execution logs captured across local unified memory architectures (Appl
 
 ## Anatomical Variance & Depth-Scaled Perimeters
 
-Uniform attention masking shatters transformer reasoning. As proven in `/configs/triadic_layer_config_v3_limit-250.json`, the Triadic Set dynamically calibrates the perimeter ($\tau$) to match the biological depth of the model:
+Uniform attention masking shatters transformer reasoning. As proven in the recorded layer calibration of the development record, the Triadic Set dynamically calibrates the perimeter ($\tau$) to match the biological depth of the model:
 * **Ingestion (`layer_0`):** Rigid boundary ($\tau = 0.00295$, $\sigma = 0.0197$) to protect syntactic token intake.
 * **Intermediate Transformation (`layer_7`):** Scaled boundary ($\tau = 0.07374$, $\sigma = 0.49161$).
 * **Terminal Semantic Generation (`layer_15`):** Thermodynamic slack allowance ($\tau = 0.10638$, $\sigma = 0.70918$).
@@ -80,13 +80,8 @@ Uniform attention masking shatters transformer reasoning. As proven in `/configs
 ## Local Replication & Auditing
 
 ### 1. Extract Calibration Perimeters from Unmodified Base Weights
-Run the empirical calibration harness to capture the baseline variance ($\sigma$), mean ($\mu$), natural density, and spatial entropy across all 16 layers:
-```bash
-python3 scripts/calibrate_triadic_v3.py
-```
+The empirical calibration harness of record, recorded-only in the development record, captured the baseline variance ($\sigma$), mean ($\mu$), natural density, and spatial entropy across all 16 layers.
 ---
 
 ### 2. Run Hardware_Synchronized MPS Streaming Benchmark
-Benchmark the Layer 12 hook latency using hardware-flushed streaming queues to isolate pure silicon execution:
-```bash
-python3 scripts/stream_triadic_latency.py
+The Layer 12 hook latency was benchmarked using hardware-flushed streaming queues to isolate pure silicon execution, the harness recorded-only in the development record.
