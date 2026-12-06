@@ -716,6 +716,7 @@ The block's sheets of record, each with its SHA-256; the central copies at the r
 | preregistrations/2026-11-25-tapspace-exhaustion-matrix.md | 382dd361f49bba283bc5288f525045747608f404a0a6c534074c6bd105fe5b38 |
 | preregistrations/2026-11-26-execution-kit.md | 028142262d97f785c0f06625a54958173ec5edc492cbb2c34be3a5d4c0889864 |
 | preregistrations/2026-11-26-separation.md | 522980e03794c5e9f2561e05f1dec35684a2682bf8dcb22cbfe1047cba893c31 |
+| preregistrations/2026-11-26-actd-adjudication-packet.md | b77b2d88c1a8e08c7c210e42219af2449aeef9866c751a3b7b6725198ab2f108 |
 | preregistrations/2026-11-28-capture-builder-spec.md | dd7b98b4888147d807896f9add1a6aebefdfc26bb90e39f1c67222342593df8e |
 | preregistrations/2026-11-28-capture-recalibration.md | 18c8a7898686624e0dafac09cfb6385822fa3245da056ce7b6043dd02e2b51ca |
 | preregistrations/2026-11-28-recalibration-runner-spec.md | 39eac83ceb125239ca3a0433c9bca0f3b6c49171c77124e57a599e1b57606e5a |
