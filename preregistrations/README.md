@@ -21,6 +21,7 @@ This folder is the program-wide collection of the sheets of record: every pre-re
 | 2026-11-25 | [tapspace-exhaustion-matrix](2026-11-25-tapspace-exhaustion-matrix.md) | the tap-space exhaustion matrix: the stratum arms read and the capture leg |
 | 2026-11-26 | [separation](2026-11-26-separation.md) | the true-separation read over the labeled cohort, the estimator and permutation laws |
 | 2026-11-26 | [execution-kit](2026-11-26-execution-kit.md) | the gate-two execution seat, the suite bank, the sandbox and timeout laws |
+| 2026-11-26 | [actd-adjudication-packet](2026-11-26-actd-adjudication-packet.md) | the label-act deep read: the per-walk surfaces, the live receipts, the forensic findings of record |
 | 2026-11-28 | [capture-recalibration](2026-11-28-capture-recalibration.md) | the staged cohort and the pure-clean re-standardization, the capture plan |
 | 2026-11-28 | [capture-builder-spec](2026-11-28-capture-builder-spec.md) | the capture builder and manifest specification, the cohort construction law |
 | 2026-11-28 | [recalibration-runner-spec](2026-11-28-recalibration-runner-spec.md) | the recalibration runner and MODE 2 battery specification, the re-standardization law |
