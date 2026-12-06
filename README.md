@@ -24,7 +24,7 @@ The record at a glance, each row pointing into the sections that carry its recei
 | **The test & evaluation program** | The 1B system under oracle verification, held-out adjudication, and pre-registered acceptance readings: 288+ typed fixture rows, every adjudication a zero-GPU mechanical replay of banked bytes. |
 | **The model ladder** | The governance map re-derived and re-validated at 3B, complete and receipted; the 8B failure-shape program carrying mechanical failure definitions in place of semantic categories, its offline-pass exports published. |
 | **The environment record** | Corpus drift measured against pinned baselines, re-baselining acts pre-registered before they run, the diagnostic panels and audit outcomes published at count level. |
-| **The qualification program** | The offline instrument complete end to end (ACT-1 through ACT-4, each piece pre-registered before compute and verified twice-run deterministic); the walk act complete (ACT-5, the first held-out ground minted on GPU); the December 2026 live testing block receipted in its white paper: 336 labeled walks, 98.77 percent of the undesirable cohort separable from the clean cohort in-band without calibration, the drift class at AUC 0.991 pooled on the content-channel excursion, and the closing run's repeat byte-identical; the live chain validation (ACT-6A) the current act. |
+| **The qualification program** | The offline instrument complete end to end (ACT-1 through ACT-4, each piece pre-registered before compute and verified twice-run deterministic); the walk act complete (ACT-5, the first held-out ground minted on GPU); the December 2026 live testing block receipted in its block document: 336 labeled walks, 98.77 percent of the undesirable cohort separable from the clean cohort in-band without calibration, the drift class at AUC 0.991 pooled on the content-channel excursion, and the closing run's repeat byte-identical; the live chain validation (ACT-6A) the current act. |
 
 ---
 
@@ -54,7 +54,7 @@ The repository itself is the evidence: the hardware telemetry, evaluation progra
 
 ## Where the Testing Stands
 
-**Where the testing stands (Nov 2026):** the initial testing and validation, the empirical record below, is complete and fully published. The qualification work now runs one block structure, blocks with phases and acts numbered inside each. Block I, the Exit Chain, is the block in progress. Its Phase 1, the offline era, is complete end to end: the paper closers (ACT-1), the detector stack (ACT-2), the ground truth (ACT-3), and the pre-registration and offline builds (ACT-4), each piece pre-registered before compute, built offline, and verified twice-run deterministic on my hardware, with the cross-domain probe closed green on both machines with zero divergence by name. Its Phase 2, the live era, is under way: the walk act (ACT-5) is complete, and the live chain validation (ACT-6A) is the current act, followed by the pilot walks (ACT-6B), the cohort sessions (ACT-7), the composite standard door (ACT-8), the ladder live (ACT-9), and the interpretation and close (ACT-10). The full structure lives in [Program Structure](docs/PROGRAM_STRUCTURE.md), and the Block I white paper and map live in [The Exit Chain Block](docs/blocks/EXIT-CHAIN-BLOCK-I.md).
+**Where the testing stands (Nov 2026):** the initial testing and validation, the empirical record below, is complete and fully published. The qualification work now runs one block structure, blocks with phases and acts numbered inside each. Block I, the Exit Chain, is the block in progress. Its Phase 1, the offline era, is complete end to end: the paper closers (ACT-1), the detector stack (ACT-2), the ground truth (ACT-3), and the pre-registration and offline builds (ACT-4), each piece pre-registered before compute, built offline, and verified twice-run deterministic on my hardware, with the cross-domain probe closed green on both machines with zero divergence by name. Its Phase 2, the live era, is under way: the walk act (ACT-5) is complete, and the live chain validation (ACT-6A) is the current act, followed by the pilot walks (ACT-6B), the cohort sessions (ACT-7), the composite standard door (ACT-8), the ladder live (ACT-9), and the interpretation and close (ACT-10). The full structure lives in [Program Structure](docs/PROGRAM_STRUCTURE.md), and the Block I record and map live in [The Exit Chain Block](docs/blocks/EXIT-CHAIN-BLOCK-I.md).
 
 ---
 
@@ -242,7 +242,7 @@ Historical era 3–5 artifacts publish here lane by lane as they land: results a
 
 Everything in the initial record ran out of band: telemetry banked, passes replayed, adjudication with zero model contact. The qualification testing is the main test: the disparate pieces of the initial record pulled into one assembled system and qualified inside live forward passes, from the offline instrument to the reconciliation close.
 
-The program is carried by one block structure, elucidated across two documents: [Program Structure](docs/PROGRAM_STRUCTURE.md) carries the three layers the program works across, the naming law with its receipt-alias mapping, the qualification arc, and the eleven-block spine; [The Exit Chain Block](docs/blocks/EXIT-CHAIN-BLOCK-I.md) carries the white paper of the December 2026 live testing block and the map of the block in progress, phase by phase and act by act, from the paper closers (ACT-1) to the Block I close (ACT-10).
+The program is carried by one block structure, elucidated across two documents: [Program Structure](docs/PROGRAM_STRUCTURE.md) carries the three layers the program works across, the naming law with its receipt-alias mapping, the qualification arc, and the eleven-block spine; [The Exit Chain Block](docs/blocks/EXIT-CHAIN-BLOCK-I.md) carries the December 2026 live testing block in full and the map of the block in progress, phase by phase and act by act, from the paper closers (ACT-1) to the Block I close (ACT-10).
 
 The restoration term is priced on its own: the Block I and Block VIII readings report the full system against both the stock baseline and the constraint-only control, so the net value of the detector and the actuator is measured separately from the constraint layer beneath them. Actuation follows acceptance: instruments present findings, and my stamps adjudicate. The forward act for every finding in this repository remains the held-out measurement on a live environment.
 
@@ -271,7 +271,7 @@ triadic-set-telemetry/
 │   ├── ARCHITECTURE_OVERVIEW.md   ← the four-tier pipeline, hook map, evaluation rig
 │   ├── PROGRAM_STRUCTURE.md       ← the testing program: the three layers, the naming law, the block spine
 │   ├── blocks/
-│   │   └── EXIT-CHAIN-BLOCK-I.md  ← the exit-chain block: the December 2026 white paper and the block map
+│   │   └── EXIT-CHAIN-BLOCK-I.md  ← the exit-chain block: the December 2026 live testing block and the block map
 │   └── protocols/            ← polished test-protocol summaries, one per program lane
 ├── configs/                  ← per-layer calibration outputs (τ/σ maps)
 ├── scripts/                  ← calibration harnesses and tooling plumbing
@@ -306,7 +306,7 @@ python3 scripts/calibrate_triadic_v3.py
 ```
 2. **Rebuild the fixture suites deterministically** from their published builders in `fixtures/`; each rebuilds byte-identically against its recorded checksum.
 3. **Read the adjudications in full** against the published exports in `telemetry/v32/`; every adjudication is stated in full, and every run it cites is checksummed.
-4. **Recompute the December block's separation numbers** from the staged cohort under `telemetry/v45/`: the labels and clean index carry the census, the per-walk functionals carry the calibration-free read's inputs, and the walks carry the generated token sequences, so the white paper's counts and headline numbers recompute from published data.
+4. **Recompute the December block's separation numbers** from the staged cohort under `telemetry/v45/`: the labels and clean index carry the census, the per-walk functionals carry the calibration-free read's inputs, and the walks carry the generated token sequences, so the block document's counts and headline numbers recompute from published data.
 5. **Benchmark the hook latency** with hardware-flushed streaming queues:
 ```bash
 python3 scripts/stream_triadic_latency.py
