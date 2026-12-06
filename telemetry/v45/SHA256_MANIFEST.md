@@ -709,11 +709,18 @@ The block's sheets of record, each with its SHA-256; the central copies at the r
 | sheet | sha256 |
 | --- | --- |
 | preregistrations/2026-11-10-master-decode.md | c7e6bb36dc3b3eed8983faa3a06da14c48303597e35ccb5a1fffe78b19ae9f01 |
+| preregistrations/2026-11-20-surface-scan.md | 4ecda7b7620f00fa49459439ea5191d7c88482796c13ffafff522071a671fc19 |
+| preregistrations/2026-11-20-suite-bank.md | 6d0e143bbb25ef90f5f5505a9638e9b4c6fc04447a2519314b2bd4897d6bfaad |
 | preregistrations/2026-11-23-census-law.md | af408c6449b9609de2844bb8ef08fa213fe208616cf6009d94442ff437e936a7 |
 | preregistrations/2026-11-25-label-law.md | a1296eb39dd10cc14c690756a429b4870c6aaae2e38fccd724b797249b471b15 |
+| preregistrations/2026-11-25-tapspace-exhaustion-matrix.md | 382dd361f49bba283bc5288f525045747608f404a0a6c534074c6bd105fe5b38 |
 | preregistrations/2026-11-26-execution-kit.md | 028142262d97f785c0f06625a54958173ec5edc492cbb2c34be3a5d4c0889864 |
 | preregistrations/2026-11-26-separation.md | 522980e03794c5e9f2561e05f1dec35684a2682bf8dcb22cbfe1047cba893c31 |
+| preregistrations/2026-11-28-capture-builder-spec.md | dd7b98b4888147d807896f9add1a6aebefdfc26bb90e39f1c67222342593df8e |
 | preregistrations/2026-11-28-capture-recalibration.md | 18c8a7898686624e0dafac09cfb6385822fa3245da056ce7b6043dd02e2b51ca |
+| preregistrations/2026-11-28-recalibration-runner-spec.md | 39eac83ceb125239ca3a0433c9bca0f3b6c49171c77124e57a599e1b57606e5a |
+| preregistrations/2026-11-28-verification-kit-spec.md | 663bf38c23ca1d0c09aa0c096b3cf7d7bc78c3a1f23a4d4257622013bd5a6d79 |
+| preregistrations/2026-12-03-shape-discrimination-read.md | ef53ecefdea4a963dc8e575c829e04467f14c3cc896b65958a8845a890a3a3b2 |
 | preregistrations/2026-12-04-raw-telemetry-read.md | 68e8c4dfccda222750c10c649c5b1b60ce9e74321ca51d8f4b26ac4061c3dfa0 |
 
 ## The original records of the block
