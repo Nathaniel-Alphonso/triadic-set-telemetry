@@ -6,6 +6,13 @@ This folder is the program-wide collection of the sheets of record: every pre-re
 
 | stamped | sheet | the act it binds |
 | --- | --- | --- |
+| 2026-10-11 | [rw15-adjudication-readout](2026-10-11-rw15-adjudication-readout.md) | the D-FW3 adjudication readout: the named-exclusion census, the backlog proposal tables, the offline readout tool law |
+| 2026-10-11 | [rw16-dual-sided-ensemble](2026-10-11-rw16-dual-sided-ensemble.md) | the dual-sided ensemble candidate: the two-direction statistic, the virgin-route ruling, the false-alarm budget |
+| 2026-10-12 | [rw17-fresh-corpus](2026-10-12-rw17-fresh-corpus.md) | the fresh-corpus amended construction: the arming table, the threshold-on-D operating point, the four fresh legs |
+| 2026-10-15 | [ap17-capture](2026-10-15-ap17-capture.md) | the attention-provenance capture: the routing-channel readout, the Gate 17 second witness, the feature set of record |
+| 2026-10-22 | [rw17-code-degeneration-census-r2](2026-10-22-rw17-code-degeneration-census-r2.md) | the emission degeneration census at the 8B: the code leg and the prose carve-out, the census typing of record |
+| 2026-11-02 | [stage1-accumulator](2026-11-02-stage1-accumulator.md) | the Stage-1 forward-pass accumulator: the trip-line slot, the checkpoint grid, the prefix standardization, the envelope, the math fold |
+| 2026-11-02 | [stage1-accumulator-amendment](2026-11-02-stage1-accumulator-amendment.md) | the accumulator amendment v1.1: the corrected baseline, the scale corrections, the thin join, the look-window sub-slot |
 | 2026-11-06 | [splitter](2026-11-06-splitter.md) | the ingress demultiplexer: the two-tier regime tripwire, the entry marks, the roles' in-band derivability, the statement-onset clock |
 | 2026-11-06 | [accumulator-streaming](2026-11-06-accumulator-streaming.md) | the streaming accumulator legs, the code and prose seats |
 | 2026-11-07 | [math-midwalk](2026-11-07-math-midwalk.md) | the mid-walk math form, the forward door's own sheet |
