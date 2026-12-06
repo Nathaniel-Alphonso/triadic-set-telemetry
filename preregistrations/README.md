@@ -94,6 +94,7 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-10-23 | era-4 | [rw17-m4-alarm-population-forensic](2026-10-23-rw17-m4-alarm-population-forensic.md) | the M4 alarm-population forensic: the phase-2 sequencing-map act, the alarm population census |
 | 2026-10-23 | era-4 | [rw17-standing-composite-ns](2026-10-23-rw17-standing-composite-ns.md) | the standing composite calibration normal-scores readout: the phase-3 completion receipt, the normal-scores calibration |
 | 2026-10-23 | era-4 | [rw17-horizon-composition](2026-10-23-rw17-horizon-composition.md) | the horizon composition candidate: the phase-4 sequencing-map act, the route-one mechanism sheet |
+| 2026-10-23 | era-4 | [rw17-content-structure-form](2026-10-23-rw17-content-structure-form.md) | the content-structure (walk-churn) form: the single pre-registered walk-churn density statistic, the count walls, the two fixture worlds |
 | 2026-10-24 | era-4 | [phase4-8b-generation-fork](2026-10-24-phase4-8b-generation-fork.md) | the 8B generation fork: the model-id swap, the honest V2 negative, the _8b namespace with the load-bearing dump-form catch |
 | 2026-10-24 | era-4 | [phase4-8b-s2-join-fork](2026-10-24-phase4-8b-s2-join-fork.md) | the s2-8b join fork: the shared PP4 instrument, the pin-slot lifecycle, the census re-measurement law |
 | 2026-10-24 | era-4 | [phase4-8b-gate17c-run-spec](2026-10-24-phase4-8b-gate17c-run-spec.md) | the 17-C 8B run sheet: the code arm, the four open design questions resolved, the E' fault record contract |
@@ -161,8 +162,16 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-11-13 | era-4 | [stage3v2-composite-v2-build](2026-11-13-stage3v2-composite-v2-build.md) | the composite v2 build: the nine live lanes, the within-walk reduction, the moments law, the three-instrument boundary contract |
 | 2026-11-13 | era-4 | [stage3v2-detector-v2-build](2026-11-13-stage3v2-detector-v2-build.md) | the repetition detector v2 build: the three typed channels, the pinned constants, the two execution doors, the battery laws |
 | 2026-11-13 | era-4 | [stage3v2-shape-metric-v2-build](2026-11-13-stage3v2-shape-metric-v2-build.md) | the bidirectional containment and shape metric v2 build: the support tiers, the verdict decision tree, the point-mass cure laws |
+| 2026-11-19 | era-4 | [act7-cohort-read](2026-11-19-act7-cohort-read.md) | the ACT-7 cohort read v4: the 177-anomaly decomposition, the GL-01 deep dig, the ruling lanes |
+| 2026-11-19 | era-4 | [act7-cohort-read-amendment](2026-11-19-act7-cohort-read-amendment.md) | the cohort read v4.1 amendment: the crossing-at-close law, the four precision guards, the review door |
+| 2026-11-19 | era-4 | [stage3v2-composite-v2-build](2026-11-19-stage3v2-composite-v2-build.md) | the composite v2 build third edition: the anchor-floor fold, the finite-sample tail cost typed openly |
+| 2026-11-19 | era-4 | [stage3v2-shape-metric-v2-build](2026-11-19-stage3v2-shape-metric-v2-build.md) | the shape metric v2 build third edition: the pooled-door fold, the strict additionality condition |
+| 2026-11-19 | era-4 | [act7rb-amendment](2026-11-19-act7rb-amendment.md) | the ACT 7R-B fourth stamped amendment: the anchor-floor fold, the single-edition re-run ordered |
+| 2026-11-20 | era-4 | [lane-b-operand-fix](2026-11-20-lane-b-operand-fix.md) | the lane-B operand fix: the crossing gates moved to the unit column, the key contract pinned |
+| 2026-11-20 | era-4 | [facemint-consolidated](2026-11-20-facemint-consolidated.md) | the facemint chain consolidated: the coordinate coverage pre-reg with its audit folds seated as one edition |
 | 2026-11-20 | era-3 | [surface-scan](2026-11-20-surface-scan.md) | the mechanical surface scan over the 272 walks, the gate-set predicates and verdicts of record |
 | 2026-11-20 | era-3 | [suite-bank](2026-11-20-suite-bank.md) | the blind suite bank: the fixture cases and run laws the kit runner draws |
+| 2026-11-21 | era-4 | [railcal-rederivation](2026-11-21-railcal-rederivation.md) | the railcal rederivation: the amended T map, the erfc quantile law, the errata owned |
 | 2026-11-23 | era-3 | [census-law](2026-11-23-census-law.md) | the domain-split verifiability amendment, the closed constraint list |
 | 2026-11-25 | era-3 | [label-law](2026-11-25-label-law.md) | the frozen eight-key label law, the failure-class taxonomy, the adjudicator's definition seat |
 | 2026-11-25 | era-3 | [tapspace-exhaustion-matrix](2026-11-25-tapspace-exhaustion-matrix.md) | the tap-space exhaustion matrix: the stratum arms read and the capture leg |
@@ -174,5 +183,12 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-11-28 | era-3 | [recalibration-runner-spec](2026-11-28-recalibration-runner-spec.md) | the recalibration runner and MODE 2 battery specification, the re-standardization law |
 | 2026-11-28 | era-3 | [verification-kit-spec](2026-11-28-verification-kit-spec.md) | the verification kit specification, the capture-push check seat |
 | 2026-11-30 | era-3 | [act5-kit-build](2026-11-30-act5-kit-build.md) | the Act 5 Phase-1 kit build and delivery pre-registration, the built kit of record |
+| 2026-11-30 | era-3 | [push-4-capture-scanner-build-1](2026-11-30-push-4-capture-scanner-build-1.md) | the Push 4 Build 1 scanner pre-reg: the P-C contract checks, the class precedence, the quiet-bug naming seat |
+| 2026-11-30 | era-3 | [push-4-capture-label-minter-build-2](2026-11-30-push-4-capture-label-minter-build-2.md) | the Push 4 Build 2 label minter pre-reg: the label mint laws, the blind tally, the era byte-invariance gate |
+| 2026-11-30 | era-3 | [push-4-faces-adapter-build-3](2026-11-30-push-4-faces-adapter-build-3.md) | the Push 4 Build 3 faces adapter pre-reg: the carry keys, the retro and holdout seat, the roster of record |
+| 2026-11-30 | era-3 | [push-4-recalibration-runner-build-4](2026-11-30-push-4-recalibration-runner-build-4.md) | the Push 4 Build 4 recalibration runner pre-reg: the pin law moves, the report-only coords read |
 | 2026-12-03 | era-3 | [shape-discrimination-read](2026-12-03-shape-discrimination-read.md) | the shape-discrimination read over the labeled cohort |
 | 2026-12-04 | era-3 | [raw-telemetry-read](2026-12-04-raw-telemetry-read.md) | the calibration-free separation read over the 336 walks, the functional law |
+| 2026-12-04 | era-3 | [live-composite-controller](2026-12-04-live-composite-controller.md) | the live composite controller pre-reg: the frozen in-band constants, the run plan, the laws |
+| 2026-12-04 | era-3 | [live-wiring](2026-12-04-live-wiring.md) | the live wiring pre-reg: the R-ENTRY4 bindings, the disarmament law, the run plan |
+| 2026-12-06 | era-4 | [the-second-seat-pre-registration-sheet](2026-12-06-the-second-seat-pre-registration-sheet.md) | the Second Seat: the P_perp fork, the paired 3-arm design, the sealed record lane |
