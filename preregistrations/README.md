@@ -30,7 +30,11 @@ This folder is the program-wide collection of the sheets of record: every pre-re
 | 2026-11-09 | [stage2-mixedregime](2026-11-09-stage2-mixedregime.md) | the mixed-regime ground truth, the construction law both routes |
 | 2026-11-10 | [crossdomain-probe](2026-11-10-crossdomain-probe.md) | the cross-domain probe, the classification receipts |
 | 2026-11-10 | [master-decode](2026-11-10-master-decode.md) | the decode-bearing stage: the walk act, the intervention act, the efficacy and safety readouts |
+| 2026-11-12 | [stage3v2-decode-amendment](2026-11-12-stage3v2-decode-amendment.md) | the decode-bearing amendment of record: the five metrics invariants, the walk-act decode law, the binding spec seat for the second-generation instruments |
 | 2026-11-13 | [phase23-build-guards](2026-11-13-phase23-build-guards.md) | the six Phase-2 / Phase-3 build guards riding the pinning stamp, the kit-build law annex |
+| 2026-11-13 | [stage3v2-composite-v2-build](2026-11-13-stage3v2-composite-v2-build.md) | the composite v2 build: the nine live lanes, the within-walk reduction, the moments law, the three-instrument boundary contract |
+| 2026-11-13 | [stage3v2-detector-v2-build](2026-11-13-stage3v2-detector-v2-build.md) | the repetition detector v2 build: the three typed channels, the pinned constants, the two execution doors, the battery laws |
+| 2026-11-13 | [stage3v2-shape-metric-v2-build](2026-11-13-stage3v2-shape-metric-v2-build.md) | the bidirectional containment and shape metric v2 build: the support tiers, the verdict decision tree, the point-mass cure laws |
 | 2026-11-20 | [surface-scan](2026-11-20-surface-scan.md) | the mechanical surface scan over the 272 walks, the gate-set predicates and verdicts of record |
 | 2026-11-20 | [suite-bank](2026-11-20-suite-bank.md) | the blind suite bank: the fixture cases and run laws the kit runner draws |
 | 2026-11-23 | [census-law](2026-11-23-census-law.md) | the domain-split verifiability amendment, the closed constraint list |
