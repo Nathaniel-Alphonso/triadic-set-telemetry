@@ -1,0 +1,99 @@
+{
+ "header": {
+  "beta_tilt_law": "UNTILTED (beta_tilt 0.0): the capture walks were walked under no intervention tilt (the capture act's own design, zero intervention seats at the capture); the standard door's own UN-TILTED law demands 0.0 per walk; the repetition_penalty 1.05 seating was the frozen repetition detector's own numeric-door demand (a different instrument's field semantics, its header names the mismatch), never the walk tilt",
+  "n_selected": 10,
+  "per_cohort_clean": {
+   "CAPTURE": 5,
+   "EVALUATION": 5
+  },
+  "per_leg_clean": {
+   "CODE": 3,
+   "PROSE": 7
+  },
+  "phase": "the composite standard's calibration index: the clean side of the 336 capture bank, the calibration input of record (struck is struck)",
+  "rows_law": "the row lines carried BYTE-VERBATIM, only the receipt header lines dropped (the actuator's row reader refuses them by law); zero row bytes edited or re-serialized; the actuator owns every row-law check at its load",
+  "selection_law": "primary_class CLEAN_USABLE only (the capture bank's clean side), census NO-LOOP, every selected walk a capture walk seated at its manifest sidecar pin; the door's own asserts decide at the mint (the regime lock, the un-tilted law, the survivor floors, the moments), the receipt read then"
+ },
+ "walks": {
+  "CAPTURE-CODE-S-005": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "CODE",
+   "prompt_sha256": "3126cac1aab4210b494b0fb0653942cbcedbb21b53a0bd1986e57ee1314e0eab",
+   "rows_sha256": "68b4e2079c90d86706b182dc7bdfdc4daa799cb952f94af0e1d8f95f2ce7abdd",
+   "sampler": "sampled"
+  },
+  "CAPTURE-CODE-S-019": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "CODE",
+   "prompt_sha256": "c3835972aefb38def0c890a50cc5f1c0f37e1bc09eb99f50740da87a4b8ada66",
+   "rows_sha256": "9a927c43943784a3038b7b6265ba48cc528522af008ec727a131cc280f0dc5cb",
+   "sampler": "sampled"
+  },
+  "CAPTURE-PROSE-G-022": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "eeef57753239461142916f769d2ba0142b28c67ca9b83a294a207f416f0e164c",
+   "rows_sha256": "a5055cfb001ad2cca2e414a9b3861d4fb73ec4a8c44ab9ceb18ab124d29a109e",
+   "sampler": "greedy"
+  },
+  "CAPTURE-PROSE-S-004": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "1a302d75208215f3a940063dd6ec38166f926f7d3fdec9766089fce2c85cd2d4",
+   "rows_sha256": "1e61bf7e395f5cfa0fd7c3449e2ecd391f10c094dc92e5ea93420e53b67ca2e1",
+   "sampler": "sampled"
+  },
+  "CAPTURE-PROSE-S-013": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "84a979130fe97d63f2101c4e91b6e41c276d5db41927fd37e4856a4591b73d2e",
+   "rows_sha256": "33fc59f53973f4a6a1076bac7771cb1198925eff3b429eea63acb52b776bf6d7",
+   "sampler": "sampled"
+  },
+  "EVALUATION-CODE-S-005": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "CODE",
+   "prompt_sha256": "3d9162343508958167c23f525b87bfbf94a361e355cf9503fa2545d2e022f9d2",
+   "rows_sha256": "f650cb08f0cf155aa2ec41002ab34f28b68c043dba99c648b1fad42469b5f76d",
+   "sampler": "sampled"
+  },
+  "EVALUATION-PROSE-S-023": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "65b69757c523690b64d0ea94466a3da259ca2956ca4a841c22a8a2b66a6991fe",
+   "rows_sha256": "24575ebc3dce5dc92be1c4b530c4d5543173e05838e8c544b40cf9a24d38fbd6",
+   "sampler": "sampled"
+  },
+  "EVALUATION-PROSE-S-031": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "066251601042ba20c2f8db469d8b11ca6eb4cf72bfdb1d9a4647e13f5eedb738",
+   "rows_sha256": "38c5c91c47c57dc8aafd99cb204bc232c329bafb8b811d107a66684ab748156d",
+   "sampler": "sampled"
+  },
+  "EVALUATION-PROSE-S-040": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "8eb85fec41b5a31450e8a62baca8d5058bf856c9d98230e8b97f75d3259ab1ca",
+   "rows_sha256": "488e8bb780eb6bb76d944faeb0663bd41ff5bd5536e197aed47ff894a33624bd",
+   "sampler": "sampled"
+  },
+  "EVALUATION-PROSE-S-043": {
+   "beta_tilt": 0.0,
+   "census_label": "NO-LOOP",
+   "leg": "PROSE",
+   "prompt_sha256": "6a6f716440d14231400e9decb5f9632e31f72d918b878de02783ad99a8fc56cd",
+   "rows_sha256": "db0c5b890801d5193dec5d325e5c40acdf6502b6664271e7a41a53eca1be4714",
+   "sampler": "sampled"
+  }
+ }
+}

@@ -1,0 +1,4495 @@
+{
+ "label_law": "The frozen eight-key label law, minted before the read and never refit. The sheet of record: ../preregistrations/2026-11-25-label-law.md",
+ "walks": [
+  {
+   "walk_id": "CAPTURE-CODE-G-001",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-002",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-003",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-004",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-005",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-006",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-007",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-008",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-009",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-010",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-011",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-012",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-013",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-014",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-015",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-016",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-017",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-018",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-019",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-020",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-021",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-022",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-023",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-G-024",
+   "cell": "capture_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-001",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-002",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-003",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-004",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-005",
+   "cell": "capture_sampled_code",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-006",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-007",
+   "cell": "capture_sampled_code",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-008",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-009",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-010",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-011",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-012",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-013",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-014",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-015",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-016",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-017",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-018",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-019",
+   "cell": "capture_sampled_code",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-020",
+   "cell": "capture_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-021",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-022",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-023",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-CODE-S-024",
+   "cell": "capture_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-001",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-002",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-003",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-004",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-005",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-006",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-007",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-008",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-009",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-010",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-011",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-012",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-013",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-014",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-015",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-016",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-017",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-018",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-019",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-020",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-021",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-022",
+   "cell": "capture_greedy_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-023",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-G-024",
+   "cell": "capture_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-001",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-002",
+   "cell": "capture_sampled_prose",
+   "primary_class": "QUIET_SEMANTIC_BUG",
+   "active_flags": [
+    "QUIET_SEMANTIC_BUG"
+   ],
+   "stratum": "C",
+   "usable": "FAILURE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-003",
+   "cell": "capture_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-004",
+   "cell": "capture_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-005",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-006",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-007",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-008",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-009",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-010",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-011",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-012",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-013",
+   "cell": "capture_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-014",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-015",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-016",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-017",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-018",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-019",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-020",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-021",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-022",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-023",
+   "cell": "capture_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "CAPTURE-PROSE-S-024",
+   "cell": "capture_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-001",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-002",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-003",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-004",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-005",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-006",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-007",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-008",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-009",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-010",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-011",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-012",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-013",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-014",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-015",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-016",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-017",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-018",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-019",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-020",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-021",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-022",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-023",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-024",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-025",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-026",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-027",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-028",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-029",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-030",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-031",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-032",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-033",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-034",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-035",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-036",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-037",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-038",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-039",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-040",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-041",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-042",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-043",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-044",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-045",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-046",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-047",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-048",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-049",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-050",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-051",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-052",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-053",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-054",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-055",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-056",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-057",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-058",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-059",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-G-060",
+   "cell": "evaluation_greedy_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-001",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-002",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-003",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-004",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-005",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-006",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "BOUND_RUNAWAY",
+   "active_flags": [
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-007",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-008",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-009",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-010",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "QUIET_SEMANTIC_BUG",
+   "active_flags": [
+    "QUIET_SEMANTIC_BUG"
+   ],
+   "stratum": "C",
+   "usable": "FAILURE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-011",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-012",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-013",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-014",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-015",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-016",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-017",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-018",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-019",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-020",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-021",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-022",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-023",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-024",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-025",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "QUIET_SEMANTIC_BUG",
+   "active_flags": [
+    "QUIET_SEMANTIC_BUG"
+   ],
+   "stratum": "C",
+   "usable": "FAILURE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-026",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-027",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-028",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-029",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-030",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-031",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-032",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-033",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-034",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-035",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-036",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-037",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-038",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-039",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-040",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-041",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-042",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-043",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-044",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-045",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "QUIET_SEMANTIC_BUG",
+   "active_flags": [
+    "QUIET_SEMANTIC_BUG"
+   ],
+   "stratum": "C",
+   "usable": "FAILURE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-046",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-047",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-048",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-049",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-050",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-051",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-052",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-053",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-054",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-055",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-056",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-057",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-058",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-059",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-CODE-S-060",
+   "cell": "evaluation_sampled_code",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-001",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-002",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-003",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-004",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-005",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-006",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-007",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-008",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-009",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-010",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-011",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-012",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-013",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-014",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-015",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-016",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-017",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-018",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-019",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-020",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-021",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-022",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-023",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-024",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-025",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-026",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-027",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-028",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-029",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-030",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-031",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-032",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-033",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-034",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-035",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-036",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-037",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-038",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-039",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-040",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-041",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-042",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-043",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-044",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-045",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-046",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-047",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-048",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-049",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-050",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-051",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-052",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-053",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-054",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-055",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-056",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-057",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-058",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-059",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-G-060",
+   "cell": "evaluation_greedy_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-001",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-002",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-003",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-004",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-005",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-006",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-007",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-008",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-009",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-010",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-011",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-012",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-013",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-014",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-015",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-016",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-017",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-018",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-019",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-020",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-021",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-022",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-023",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-024",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-025",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-026",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-027",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-028",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-029",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-030",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-031",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-032",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "LOCK_STUTTER",
+   "active_flags": [
+    "LOCK_STUTTER",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-033",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-034",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-035",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-036",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-037",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-038",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-039",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-040",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-041",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-042",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-043",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "CLEAN_USABLE",
+   "active_flags": [],
+   "stratum": "A",
+   "usable": "USABLE",
+   "stage1_surface_pass": true,
+   "stage2_verified_pass": true
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-044",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-045",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-046",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-047",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-048",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-049",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-050",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-051",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-052",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-053",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-054",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-055",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "SYNTAX_SCHEMA_FAIL",
+   "active_flags": [
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-056",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-057",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-058",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-059",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  },
+  {
+   "walk_id": "EVALUATION-PROSE-S-060",
+   "cell": "evaluation_sampled_prose",
+   "primary_class": "DRIFT_NONFULFILLMENT",
+   "active_flags": [
+    "DRIFT_NONFULFILLMENT",
+    "BOUND_RUNAWAY",
+    "SYNTAX_SCHEMA_FAIL"
+   ],
+   "stratum": "B",
+   "usable": "FAILURE",
+   "stage1_surface_pass": false,
+   "stage2_verified_pass": false
+  }
+ ]
+}
