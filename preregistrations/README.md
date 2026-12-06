@@ -1,6 +1,6 @@
 # Preregistrations
 
-This folder is the program-wide collection of the sheets of record: every pre-registration that binds an act of the program, each committed before its compute, each carrying its drafted date and its stamped date inside. The law: nothing builds before its sheet carries the owner's stamp; the bytes pin at his stamp and are never edited after, post-stamp amendments riding the ledger as his stamp's own acts; the dated filename carries the stamped date of record; the testing lanes hold their own copies at their own names, this folder holding the central collection, byte-identical to the lane copies.
+This folder is the program-wide collection of the sheets of record: every pre-registration that binds an act of the program, each committed before its compute, each carrying its drafted date and its stamped date inside. The law: nothing builds before its sheet carries the stamp; the bytes pin at the stamp and are never edited after, post-stamp amendments riding the record as the stamp's own acts; the dated filename carries the stamped date of record; the testing lanes hold their own copies at their own names, this folder holding the central collection, byte-identical to the lane copies.
 
 ## The sheets of record
 
@@ -14,7 +14,7 @@ This folder is the program-wide collection of the sheets of record: every pre-re
 | 2026-11-10 | [crossdomain-probe](2026-11-10-crossdomain-probe.md) | the cross-domain probe, the classification receipts |
 | 2026-11-10 | [master-decode](2026-11-10-master-decode.md) | the decode-bearing stage: the walk act, the intervention act, the efficacy and safety readouts |
 | 2026-11-23 | [census-law](2026-11-23-census-law.md) | the domain-split verifiability amendment, the closed constraint list |
-| 2026-11-25 | [label-law](2026-11-25-label-law.md) | the frozen eight-key label law, the failure-class taxonomy, the owner's definition seat |
+| 2026-11-25 | [label-law](2026-11-25-label-law.md) | the frozen eight-key label law, the failure-class taxonomy, the adjudicator's definition seat |
 | 2026-11-26 | [separation](2026-11-26-separation.md) | the true-separation read over the labeled cohort, the estimator and permutation laws |
 | 2026-11-26 | [execution-kit](2026-11-26-execution-kit.md) | the gate-two execution seat, the suite bank, the sandbox and timeout laws |
 | 2026-11-28 | [capture-recalibration](2026-11-28-capture-recalibration.md) | the staged cohort and the pure-clean re-standardization, the capture plan |
