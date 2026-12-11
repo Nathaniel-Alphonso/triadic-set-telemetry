@@ -192,3 +192,4 @@ The era column seats each sheet at its era of record: era-1 the October founding
 | 2026-12-04 | era-3 | [live-composite-controller](2026-12-04-live-composite-controller.md) | the live composite controller pre-reg: the frozen in-band constants, the run plan, the laws |
 | 2026-12-04 | era-3 | [live-wiring](2026-12-04-live-wiring.md) | the live wiring pre-reg: the R-ENTRY4 bindings, the disarmament law, the run plan |
 | 2026-12-06 | era-4 | [the-second-seat-pre-registration-sheet](2026-12-06-the-second-seat-pre-registration-sheet.md) | the Second Seat: the P_perp fork, the paired 3-arm design, the sealed record lane |
+| 2026-12-11 | era-4 | [quiet-bug-probe-rung-1](2026-12-11-quiet-bug-probe-rung-1.md) | the quiet-bug probe rung 1 pre-reg: the statistical-fold edition, the unconfounded within-seat frame, the six-seat read |
